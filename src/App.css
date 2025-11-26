@@ -4,3 +4,44 @@ body,
     height: 100%;
     margin: 0;
 }
+
+body {
+    display: flex;
+}
+
+/* Контейнер шириной 700px и высотой 300px */
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 700px;
+    height: 300px;
+}
+
+/* Элементы круги 100х100px (свойство border-radius: 50% делает круг из квадрата) 
+   Цвет элементов - #DAA520 */
+.flex-container div {
+    width: 100px;
+    height: 100px;
+    background-color: #daa520;
+    border-radius: 50%;
+}
+
+/* 1 и 5 элементы прижаты к верхнему краю оси Y */
+.flex-container div:nth-child(1),
+.flex-container div:nth-child(5) {
+    align-self: flex-start;
+    margin-top: 0;
+}
+
+/* 2 и 4 элементы посередине по оси Y */
+.flex-container div:nth-child(2),
+.flex-container div:nth-child(4) {
+    align-self: center;
+}
+
+/* 3 элемент внизу по оси Y */
+.flex-container div:nth-child(3) {
+    align-self: flex-end;
+    /* margin-bottom: 0; */
+}
